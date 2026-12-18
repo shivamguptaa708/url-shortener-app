@@ -24,7 +24,7 @@ import com.url.shortener.models.User;
 import com.url.shortener.service.UrlMappingService;
 import com.url.shortener.service.UserService;
 
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {"http://localhost:5173", "https://linkmetrics.netlify.app"})
 @RestController
 @RequestMapping("/api/urls")
 public class UrlMappingController {
